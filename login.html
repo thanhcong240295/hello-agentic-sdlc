@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; script-src 'self'; connect-src 'none'; form-action 'none'; base-uri 'none'">
+  <title>Sign in | Hello Agentic SDLC</title>
+  <link rel="stylesheet" href="login.css">
+  <script src="login.js" defer></script>
+</head>
+<body>
+  <main>
+    <section class="card" aria-labelledby="login-title">
+      <div class="brand">
+        <svg aria-hidden="true" width="36" height="36" viewBox="0 0 36 36" fill="none">
+          <rect width="36" height="36" rx="10" fill="currentColor"/>
+          <path d="m13 12-6 6 6 6m10-12 6 6-6 6m-3-15-4 18" stroke="white" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <span>Hello Agentic SDLC</span>
+      </div>
+      <h1 id="login-title">Sign in</h1>
+      <p class="intro">Enter your email and password to continue.</p>
+      <form id="login-form" novalidate autocomplete="off">
+        <div class="field">
+          <label for="email">Email address</label>
+          <input id="email" type="email" required autocomplete="off" autocapitalize="none" spellcheck="false" placeholder="you@example.com" aria-describedby="email-error">
+          <p class="error" id="email-error" aria-live="polite"></p>
+        </div>
+        <div class="field">
+          <label for="password">Password</label>
+          <input id="password" type="password" required autocomplete="off" placeholder="Enter your password" aria-describedby="password-error">
+          <p class="error" id="password-error" aria-live="polite"></p>
+        </div>
+        <button type="submit">Sign in</button>
+        <p id="status" class="success" role="status"></p>
+      </form>
+      <aside class="notice">
+        <strong>Demo only</strong>
+        <p>Use sample credentials. This form checks your input locally and does not sign you in or save your details.</p>
+      </aside>
+      <noscript>Enable JavaScript to try the sign-in demo.</noscript>
+    </section>
+  </main>
+</body>
+</html>
